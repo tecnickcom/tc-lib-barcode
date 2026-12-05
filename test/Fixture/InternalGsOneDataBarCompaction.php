@@ -3,7 +3,6 @@
 /**
  * InternalGsOneDataBarCompaction.php
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>
@@ -21,7 +20,6 @@ use Com\Tecnick\Barcode\Type\Linear\GsOneDataBar\Compaction;
 /**
  * Exposes the character encoders of the general purpose data compaction.
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

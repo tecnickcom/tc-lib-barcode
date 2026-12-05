@@ -3,7 +3,6 @@
 /**
  * GsOneDataBarExpandedDecoder.php
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>
@@ -21,7 +20,6 @@ use Com\Tecnick\Barcode\Type\Linear\GsOneDataBar\Compaction;
 /**
  * Reads back the general purpose data compaction field of GS1 DataBar Expanded.
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

@@ -3,7 +3,6 @@
 /**
  * InternalHibc.php
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>
@@ -19,7 +18,6 @@ namespace Test\Fixture;
 /**
  * Exposes the data structure checks of the HIBC supplier labeling standard.
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

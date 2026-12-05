@@ -3,7 +3,6 @@
 /**
  * MicroQrEncodingModeTest.php
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>
@@ -22,7 +21,6 @@ use Com\Tecnick\Barcode\Type\Square\MicroQrCode\MicroQrEncodingMode;
 /**
  * Micro QR Code encodation mode enum test
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

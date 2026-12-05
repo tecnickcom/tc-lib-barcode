@@ -3,7 +3,6 @@
 /**
  * QrCodeDecoder.php
  *
- * @since       2026-09-02
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>
@@ -26,7 +25,6 @@ use Com\Tecnick\Barcode\Type\Square\QrCode\Geometry;
  * and message, following the reference decoding algorithm of section 12 of
  * ISO/IEC 18004 in reverse of the encoding clauses.
  *
- * @since       2026-09-02
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

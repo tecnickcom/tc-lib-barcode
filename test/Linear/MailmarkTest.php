@@ -3,7 +3,6 @@
 /**
  * MailmarkTest.php
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>
@@ -23,7 +22,6 @@ use Test\TestUtil;
 /**
  * Royal Mail Mailmark 4-state barcode class test
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

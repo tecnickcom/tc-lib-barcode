@@ -3,7 +3,6 @@
 /**
  * MicroQrCodeDecoder.php
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>
@@ -23,7 +22,6 @@ use Com\Tecnick\Barcode\Type\Square\QrCode\Data as QrData;
 /**
  * Reads a Micro QR Code symbol back into its symbol number, mask and message.
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

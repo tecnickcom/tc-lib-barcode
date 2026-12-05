@@ -3,7 +3,6 @@
 /**
  * InternalCodeThreeNineExtCheck.php
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>
@@ -19,7 +18,6 @@ namespace Test\Fixture;
 /**
  * Exposes the check character alphabet of the extended CODE 39.
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

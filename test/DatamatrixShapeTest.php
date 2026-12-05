@@ -3,7 +3,6 @@
 /**
  * DatamatrixShapeTest.php
  *
- * @since       2026-07-17
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>
@@ -21,7 +20,6 @@ use Com\Tecnick\Barcode\Type\Square\Datamatrix\DatamatrixShape;
 /**
  * DatamatrixShape enum test
  *
- * @since       2026-07-17
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

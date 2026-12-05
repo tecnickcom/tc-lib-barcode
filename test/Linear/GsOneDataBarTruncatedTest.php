@@ -3,7 +3,6 @@
 /**
  * GsOneDataBarTruncatedTest.php
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>
@@ -22,7 +21,6 @@ use Test\TestUtil;
 /**
  * GS1 DataBar Truncated Barcode class test
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

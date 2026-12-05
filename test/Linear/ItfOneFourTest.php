@@ -3,7 +3,6 @@
 /**
  * ItfOneFourTest.php
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>
@@ -22,7 +21,6 @@ use Test\TestUtil;
 /**
  * ITF-14 Barcode class test
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

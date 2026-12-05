@@ -3,7 +3,6 @@
 /**
  * HibcThreeNineTest.php
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>
@@ -25,7 +24,6 @@ use Test\TestUtil;
  * The data structure layer is shared by every HIBC carrier, so it is covered
  * here and the other carriers only check that they encode what it produces.
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

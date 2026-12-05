@@ -3,7 +3,6 @@
 /**
  * InternalHelpersTest.php
  *
- * @since       2026-04-19
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>
@@ -21,7 +20,6 @@ use Test\Fixture\InternalBarcodeType;
 /**
  * Internal helper methods test
  *
- * @since       2026-04-19
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

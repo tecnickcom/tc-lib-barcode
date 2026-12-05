@@ -3,7 +3,6 @@
 /**
  * InternalHanXin.php
  *
- * @since       2026-09-02
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>
@@ -19,7 +18,6 @@ namespace Test\Fixture;
 /**
  * Exposes the data analysis of the Han Xin Code encoder.
  *
- * @since       2026-09-02
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

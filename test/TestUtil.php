@@ -3,7 +3,6 @@
 /**
  * TestUtil.php
  *
- * @since       2020-12-19
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>
@@ -21,7 +20,6 @@ use PHPUnit\Framework\TestCase;
 /**
  * Base test case with the assertion and output capture helpers used by the test suite.
  *
- * @since       2020-12-19
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

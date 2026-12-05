@@ -3,7 +3,6 @@
 /**
  * InternalMailmarkPostCode.php
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>
@@ -19,7 +18,6 @@ namespace Test\Fixture;
 /**
  * Exposes the post code pattern blocks of Royal Mail Mailmark.
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

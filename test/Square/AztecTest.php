@@ -3,7 +3,6 @@
 /**
  * AztecTest.php
  *
- * @since       2023-10-20
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>
@@ -24,7 +23,6 @@ use Test\TestUtil;
 /**
  * AZTEC Barcode class test
  *
- * @since       2023-10-20
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

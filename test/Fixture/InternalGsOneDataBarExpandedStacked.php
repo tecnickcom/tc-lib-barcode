@@ -3,7 +3,6 @@
 /**
  * InternalGsOneDataBarExpandedStacked.php
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>
@@ -22,7 +21,6 @@ use Com\Tecnick\Barcode\Type\Linear\GsOneDataBarExpandedStacked;
 /**
  * Exposes the internals of the GS1 DataBar Expanded Stacked encoder.
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

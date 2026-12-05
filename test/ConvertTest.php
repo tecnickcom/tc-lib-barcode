@@ -3,7 +3,6 @@
 /**
  * ConvertTest.php
  *
- * @since       2026-05-21
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>
@@ -21,7 +20,6 @@ use Test\Fixture\InternalConvert;
 /**
  * Convert class test
  *
- * @since       2026-05-21
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

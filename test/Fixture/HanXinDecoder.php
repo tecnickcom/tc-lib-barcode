@@ -3,7 +3,6 @@
 /**
  * HanXinDecoder.php
  *
- * @since       2026-09-02
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>
@@ -24,7 +23,6 @@ use Com\Tecnick\Barcode\Type\Square\HanXin\Geometry;
  * Reads a Han Xin Code symbol back into its version, error correction level,
  * mask and message.
  *
- * @since       2026-09-02
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

@@ -3,7 +3,6 @@
 /**
  * BarcodeTypeTest.php
  *
- * @since       2026-07-17
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>
@@ -23,7 +22,6 @@ use Com\Tecnick\Barcode\Exception as BarcodeException;
 /**
  * BarcodeType enum test
  *
- * @since       2026-07-17
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

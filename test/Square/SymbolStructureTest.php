@@ -3,7 +3,6 @@
 /**
  * SymbolStructureTest.php
  *
- * @since       2026-08-27
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>
@@ -29,7 +28,6 @@ use Test\TestUtil;
 /**
  * Structural checks on the generated square symbols.
  *
- * @since       2026-08-27
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

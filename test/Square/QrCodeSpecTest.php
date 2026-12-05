@@ -3,7 +3,6 @@
 /**
  * QrCodeSpecTest.php
  *
- * @since       2026-09-02
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>
@@ -31,7 +30,6 @@ use Test\TestUtil;
  * tables the encoder computes rather than tabulates are checked against the
  * published values of the same tables.
  *
- * @since       2026-09-02
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

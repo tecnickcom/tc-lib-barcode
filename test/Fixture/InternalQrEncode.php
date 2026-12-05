@@ -3,7 +3,6 @@
 /**
  * InternalQrEncode.php
  *
- * @since       2026-09-02
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>
@@ -23,7 +22,6 @@ use Com\Tecnick\Barcode\Type\Square\QrCode\Encode;
  * Exposes the internals of the QR Code symbol builder that no public entry
  * point reaches on its own.
  *
- * @since       2026-09-02
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

@@ -3,7 +3,6 @@
 /**
  * MicroQrEccLevelTest.php
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>
@@ -21,7 +20,6 @@ use Com\Tecnick\Barcode\Type\Square\MicroQrCode\MicroQrEccLevel;
 /**
  * Micro QR Code error correction level enum test
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

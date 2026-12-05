@@ -3,7 +3,6 @@
 /**
  * TestStrings.php
  *
- * @since       2016-08-31
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>
@@ -19,7 +18,6 @@ namespace Test;
 /**
  * Barcode class test
  *
- * @since       2016-08-31
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

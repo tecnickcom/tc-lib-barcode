@@ -3,7 +3,6 @@
 /**
  * InternalCodeOneTwoEight.php
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>
@@ -21,7 +20,6 @@ use Com\Tecnick\Barcode\Type\Linear\CodeOneTwoEight;
 /**
  * Exposes the internals of the CODE 128 encoder.
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

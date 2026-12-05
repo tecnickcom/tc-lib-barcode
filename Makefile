@@ -1,6 +1,5 @@
 # makefile
 #
-# @since       2015-02-21
 # @category    Library
 # @package     Barcode
 # @author      Nicola Asuni <info@tecnick.com>

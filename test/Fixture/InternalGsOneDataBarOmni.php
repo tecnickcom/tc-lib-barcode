@@ -3,7 +3,6 @@
 /**
  * InternalGsOneDataBarOmni.php
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>
@@ -21,7 +20,6 @@ use Com\Tecnick\Barcode\Type\Linear\GsOneDataBarOmni;
 /**
  * Exposes the internals of the GS1 DataBar Omnidirectional encoder.
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

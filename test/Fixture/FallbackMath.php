@@ -3,7 +3,6 @@
 /**
  * FallbackMath.php
  *
- * @since       2026-08-06
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

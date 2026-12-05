@@ -3,7 +3,6 @@
 /**
  * InternalDatamatrixEncode.php
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>
@@ -19,7 +18,6 @@ namespace Test\Fixture;
 /**
  * Exposes the codeword buffer of the Data Matrix high level encoder.
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

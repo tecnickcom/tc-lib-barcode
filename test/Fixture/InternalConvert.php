@@ -3,7 +3,6 @@
 /**
  * InternalConvert.php
  *
- * @since       2026-05-21
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

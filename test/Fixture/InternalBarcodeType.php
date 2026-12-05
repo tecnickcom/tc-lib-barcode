@@ -3,7 +3,6 @@
 /**
  * InternalBarcodeType.php
  *
- * @since       2026-04-19
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

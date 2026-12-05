@@ -3,7 +3,6 @@
 /**
  * InternalCodeFourNine.php
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>
@@ -21,7 +20,6 @@ use Com\Tecnick\Barcode\Type\Linear\CodeFourNine;
 /**
  * Exposes the internals of the CODE 49 encoder.
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>

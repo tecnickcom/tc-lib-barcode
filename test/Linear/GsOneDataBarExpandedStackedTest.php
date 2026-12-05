@@ -3,7 +3,6 @@
 /**
  * GsOneDataBarExpandedStackedTest.php
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>
@@ -24,7 +23,6 @@ use Test\TestUtil;
 /**
  * GS1 DataBar Expanded Stacked Barcode class test
  *
- * @since       2026-09-01
  * @category    Library
  * @package     Barcode
  * @author      Nicola Asuni <info@tecnick.com>
