@@ -360,6 +360,7 @@ abstract class Convert
             return [];
         }
 
+        /** @var array<int, array<int, string>> $cols */
         $cols = \array_map(null, ...$grid);
         $bars = [];
         foreach ($cols as $posx => $col) {
