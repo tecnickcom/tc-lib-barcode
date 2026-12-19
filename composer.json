@@ -95,7 +95,7 @@
     "php": "^8.2",
     "ext-ctype": "*",
     "ext-pcre": "*",
-    "tecnickcom/tc-lib-color": "~3.2.4"
+    "tecnickcom/tc-lib-color": "~3.2.5"
   },
   "suggest": {
     "ext-bcmath": "Speeds up the arbitrary precision arithmetic used by the IMB and PDF417 barcode types (a pure-PHP implementation is used when missing)",
