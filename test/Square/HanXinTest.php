@@ -288,7 +288,7 @@ class HanXinTest extends TestUtil
             return;
         }
 
-        $this->assertSame($size, ($alignment[0] ?? 0) + (($alignment[2] ?? 0) * ($alignment[1] ?? 0)));
+        $this->assertSame($size, $alignment[0] + ($alignment[2] * $alignment[1]));
     }
 
     /**
