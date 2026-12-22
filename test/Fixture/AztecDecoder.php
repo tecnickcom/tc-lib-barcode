@@ -31,39 +31,39 @@ final class AztecDecoder
     /**
      * Upper table.
      */
-    private const TABLE_UPPER = 0;
+    private const int TABLE_UPPER = 0;
 
     /**
      * Lower table.
      */
-    private const TABLE_LOWER = 1;
+    private const int TABLE_LOWER = 1;
 
     /**
      * Mixed table.
      */
-    private const TABLE_MIXED = 2;
+    private const int TABLE_MIXED = 2;
 
     /**
      * Punct table.
      */
-    private const TABLE_PUNCT = 3;
+    private const int TABLE_PUNCT = 3;
 
     /**
      * Digit table.
      */
-    private const TABLE_DIGIT = 4;
+    private const int TABLE_DIGIT = 4;
 
     /**
      * Binary table.
      */
-    private const TABLE_BINARY = 5;
+    private const int TABLE_BINARY = 5;
 
     /**
      * Number of bits of a code word of each table.
      *
      * @var array<int, int>
      */
-    private const TABLE_BITS = [
+    private const array TABLE_BITS = [
         self::TABLE_UPPER => 5,
         self::TABLE_LOWER => 5,
         self::TABLE_MIXED => 5,
@@ -77,7 +77,7 @@ final class AztecDecoder
      *
      * @var array<int, array<int, string>>
      */
-    private const TABLES = [
+    private const array TABLES = [
         self::TABLE_UPPER => [
             'CTRL_PS',
             ' ',

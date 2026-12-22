@@ -34,9 +34,9 @@ class CodeOneSixKTest extends TestUtil
     /**
      * Height in modules of a row and of a separator bar
      */
-    private const ROW_HEIGHT = 8;
+    private const int ROW_HEIGHT = 8;
 
-    private const SEPARATOR = 1;
+    private const int SEPARATOR = 1;
 
     protected function getTestObject(): \Com\Tecnick\Barcode\Barcode
     {

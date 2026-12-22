@@ -36,7 +36,7 @@ class GsOneDataBarCompactionTest extends TestUtil
     /**
      * Smallest number of symbol characters of GS1 DataBar Expanded
      */
-    private const MINIMUM = 4;
+    private const int MINIMUM = 4;
 
     /**
      * Encode a character sequence into a field padded to the capacity of the

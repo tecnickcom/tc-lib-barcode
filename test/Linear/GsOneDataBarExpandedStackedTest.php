@@ -35,7 +35,7 @@ class GsOneDataBarExpandedStackedTest extends TestUtil
     /**
      * Height in modules of a row
      */
-    private const ROW_HEIGHT = 34;
+    private const int ROW_HEIGHT = 34;
 
     protected function getTestObject(): \Com\Tecnick\Barcode\Barcode
     {

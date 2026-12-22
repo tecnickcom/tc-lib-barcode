@@ -34,7 +34,7 @@ class GsOneDataBarExpandedDecoder
      *
      * @var array<int, string>
      */
-    private const ALPHANUMERIC_PUNCTUATION = [
+    private const array ALPHANUMERIC_PUNCTUATION = [
         58 => '*',
         59 => ',',
         60 => '-',
@@ -47,7 +47,7 @@ class GsOneDataBarExpandedDecoder
      *
      * @var array<int, string>
      */
-    private const ISO646_PUNCTUATION = [
+    private const array ISO646_PUNCTUATION = [
         232 => '!',
         233 => '"',
         234 => '%',

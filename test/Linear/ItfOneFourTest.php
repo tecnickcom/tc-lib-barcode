@@ -33,12 +33,12 @@ class ItfOneFourTest extends TestUtil
     /**
      * Bearer bar thickness in modules
      */
-    private const BEARER = 10;
+    private const int BEARER = 10;
 
     /**
      * Quiet zone width in modules
      */
-    private const QUIET_ZONE = 20;
+    private const int QUIET_ZONE = 20;
 
     protected function getTestObject(): \Com\Tecnick\Barcode\Barcode
     {

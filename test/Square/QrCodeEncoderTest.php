@@ -43,7 +43,7 @@ class QrCodeEncoderTest extends TestUtil
      *
      * @var array<int, string>
      */
-    private const ANNEX_I_SYMBOL = [
+    private const array ANNEX_I_SYMBOL = [
         '111111100101101111111',
         '100000100111101000001',
         '101110101000001011101',
@@ -73,7 +73,7 @@ class QrCodeEncoderTest extends TestUtil
      *
      * @var array<int, int>
      */
-    private const ANNEX_I_CODEWORDS = [
+    private const array ANNEX_I_CODEWORDS = [
         0x10,
         0x20,
         0x0C,

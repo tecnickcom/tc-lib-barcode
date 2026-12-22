@@ -42,7 +42,7 @@ class HanXinTest extends TestUtil
      *
      * @var array<int, string>
      */
-    private const SYMBOL_ONE = [
+    private const array SYMBOL_ONE = [
         '11111110001000001111111',
         '10000000110001100000001',
         '10111110001010101111101',
@@ -74,7 +74,7 @@ class HanXinTest extends TestUtil
      *
      * @var array<int, string>
      */
-    private const SYMBOL_TWO = [
+    private const array SYMBOL_TWO = [
         '11111110001011000000100000010101101111111',
         '10000000001011110010000000011010100000001',
         '10111110111111111010111011101111101111101',

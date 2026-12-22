@@ -14,9 +14,9 @@ URL:       https://github.com/%{gh_owner}/%{gh_project}
 
 BuildArch: noarch
 
-Requires:  php(language) >= 8.2.0
+Requires:  php(language) >= 8.3.0
 Requires:  php-composer(%{c_vendor}/tc-lib-color) < 4.0.0
-Requires:  php-composer(%{c_vendor}/tc-lib-color) >= 3.2.5
+Requires:  php-composer(%{c_vendor}/tc-lib-color) >= 3.3.0
 Requires:  php-ctype
 Requires:  php-date
 Requires:  php-pcre

@@ -42,7 +42,7 @@ class SymbolStructureTest extends TestUtil
      *
      * @var int
      */
-    private const MAX_COMPACT_CODEWORDS = 64;
+    private const int MAX_COMPACT_CODEWORDS = 64;
 
     protected function getTestObject(): Barcode
     {

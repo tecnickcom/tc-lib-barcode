@@ -33,7 +33,7 @@ class PlesseyTest extends TestUtil
     /**
      * One bit is one pitch of twelve modules
      */
-    private const PITCH = 12;
+    private const int PITCH = 12;
 
     protected function getTestObject(): \Com\Tecnick\Barcode\Barcode
     {

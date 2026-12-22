@@ -32,6 +32,7 @@ class InternalAztec extends \Com\Tecnick\Barcode\Type\Square\Aztec\Encode
      *
      * @param array<int> $bitstream Array of bits.
      */
+    #[\Override]
     protected function addCheckWords(array &$bitstream, int &$totbits, int $nbits, int $wsize): int
     {
         $numcdw = parent::addCheckWords($bitstream, $totbits, $nbits, $wsize);

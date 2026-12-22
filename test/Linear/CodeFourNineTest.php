@@ -35,7 +35,7 @@ class CodeFourNineTest extends TestUtil
     /**
      * Number of modules of a row, the start pattern, four symbol characters and the stop pattern
      */
-    private const ROW_MODULES = 70;
+    private const int ROW_MODULES = 70;
 
     protected function getTestObject(): \Com\Tecnick\Barcode\Barcode
     {

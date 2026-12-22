@@ -31,32 +31,32 @@ final class DatamatrixDecoder
     /**
      * ASCII encodation.
      */
-    private const ENC_ASCII = 0;
+    private const int ENC_ASCII = 0;
 
     /**
      * C40 encodation.
      */
-    private const ENC_C40 = 1;
+    private const int ENC_C40 = 1;
 
     /**
      * Text encodation.
      */
-    private const ENC_TXT = 2;
+    private const int ENC_TXT = 2;
 
     /**
      * ANSI X12 encodation.
      */
-    private const ENC_X12 = 3;
+    private const int ENC_X12 = 3;
 
     /**
      * EDIFACT encodation.
      */
-    private const ENC_EDF = 4;
+    private const int ENC_EDF = 4;
 
     /**
      * Base 256 encodation.
      */
-    private const ENC_B256 = 5;
+    private const int ENC_B256 = 5;
 
     /**
      * Codeword stream being decoded.

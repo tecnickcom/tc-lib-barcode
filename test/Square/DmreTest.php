@@ -44,7 +44,7 @@ class DmreTest extends TestUtil
      *
      * @var array<int, array{int, int, int, int, int, int, int}>
      */
-    private const TABLE_ONE = [
+    private const array TABLE_ONE = [
         [8,  48,  6,  22, 2, 18,  15],
         [8,  64,  6,  14, 4, 24,  18],
         [8,  80,  6,  18, 4, 32,  22],
@@ -68,42 +68,42 @@ class DmreTest extends TestUtil
     /**
      * Rows of the reference symbol.
      */
-    private const REFERENCE_ROWS = 8;
+    private const int REFERENCE_ROWS = 8;
 
     /**
      * Columns of the reference symbol.
      */
-    private const REFERENCE_COLS = 64;
+    private const int REFERENCE_COLS = 64;
 
     /**
      * Columns of a data region of the reference symbol, finder pattern included.
      */
-    private const REFERENCE_REGION_COLS = 16;
+    private const int REFERENCE_REGION_COLS = 16;
 
     /**
      * Data regions of the reference symbol.
      */
-    private const REFERENCE_REGIONS = 4;
+    private const int REFERENCE_REGIONS = 4;
 
     /**
      * Rows of the mapping matrix of the reference symbol.
      */
-    private const REFERENCE_MAP_ROWS = 6;
+    private const int REFERENCE_MAP_ROWS = 6;
 
     /**
      * Columns of the mapping matrix of the reference symbol.
      */
-    private const REFERENCE_MAP_COLS = 56;
+    private const int REFERENCE_MAP_COLS = 56;
 
     /**
      * Data codewords of the reference symbol.
      */
-    private const REFERENCE_DATA_CODEWORDS = 24;
+    private const int REFERENCE_DATA_CODEWORDS = 24;
 
     /**
      * Error correction codewords of the reference symbol.
      */
-    private const REFERENCE_ERROR_CODEWORDS = 18;
+    private const int REFERENCE_ERROR_CODEWORDS = 18;
 
     /**
      * The 8x64 symbol of Figure 1 of ISO/IEC 21471:2025, which encodes
@@ -111,7 +111,7 @@ class DmreTest extends TestUtil
      *
      * @var array<int, string>
      */
-    private const REFERENCE = [
+    private const array REFERENCE = [
         '1010101010101010101010101010101010101010101010101010101010101010',
         '1010001010111001101010111011111110001110000000011101010100010101',
         '1011000000000110110111111110111010110000101001101101001000010110',

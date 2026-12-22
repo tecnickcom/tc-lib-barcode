@@ -39,7 +39,7 @@ class DmreReferenceSymbols
      *
      * @var array<string, string>
      */
-    public const CONTENT = [
+    public const array CONTENT = [
         '8x48' => 'A1B2C3D4E5F6G7H8I9',
         '8x64' => 'A1B2C3D4E5F6G7H8I9J0K1L2',
         '8x80' => 'A1B2C3D4E5F6G7H8I9J0K1L2M3N4O5P6',
@@ -63,7 +63,7 @@ class DmreReferenceSymbols
     /**
      * @var array<string, array<int, string>>
      */
-    public const SYMBOLS = [
+    public const array SYMBOLS = [
         '8x48' => [
             '101010101010101010101010101010101010101010101010',
             '101000101000111111100111101110100000010001000001',

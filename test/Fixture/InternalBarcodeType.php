@@ -20,9 +20,9 @@ namespace Test\Fixture;
  */
 class InternalBarcodeType extends \Com\Tecnick\Barcode\Type
 {
-    protected const TYPE = 'linear';
+    protected const string TYPE = 'linear';
 
-    protected const FORMAT = 'INTERNAL';
+    protected const string FORMAT = 'INTERNAL';
 
     /**
      * @var array<int, array{int, int, int, int}>|null
@@ -42,6 +42,7 @@ class InternalBarcodeType extends \Com\Tecnick\Barcode\Type
         parent::__construct('12', -2, -3, 'black', [], [-2, -1, 0, 1]);
     }
 
+    #[\Override]
     protected function setParameters(): void
     {
         if ($this->useParentHooks) {
@@ -52,6 +53,7 @@ class InternalBarcodeType extends \Com\Tecnick\Barcode\Type
         $this->params = ['ok'];
     }
 
+    #[\Override]
     protected function setBars(): void
     {
         if ($this->useParentHooks) {
@@ -93,6 +95,7 @@ class InternalBarcodeType extends \Com\Tecnick\Barcode\Type
     /**
      * @return array<int, array{int, int, int, int}>
      */
+    #[\Override]
     protected function getRotatedBarArray(): array
     {
         if ($this->rotatedBarsOverride !== null) {

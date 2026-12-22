@@ -33,7 +33,7 @@ class GsOneDataBarStackedOmniTest extends TestUtil
     /**
      * Height in modules of each of the two rows
      */
-    private const ROW_HEIGHT = 33;
+    private const int ROW_HEIGHT = 33;
 
     protected function getTestObject(): \Com\Tecnick\Barcode\Barcode
     {
