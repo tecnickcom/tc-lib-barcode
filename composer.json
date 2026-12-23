@@ -95,7 +95,7 @@
     "php": "^8.3",
     "ext-ctype": "*",
     "ext-pcre": "*",
-    "tecnickcom/tc-lib-color": "~3.3.0"
+    "tecnickcom/tc-lib-color": "~3.3.1"
   },
   "suggest": {
     "ext-bcmath": "Speeds up the arbitrary precision arithmetic used by the IMB and PDF417 barcode types (a pure-PHP implementation is used when missing)",
@@ -106,9 +106,9 @@
   "prefer-stable": true,
   "require-dev": {
     "ext-gd": "*",
-    "carthage-software/mago": "1.68.0",
+    "carthage-software/mago": "1.69.0",
     "pdepend/pdepend": "~3.1.0",
-    "phpunit/phpunit": "~12.5.50 || ~13.5.4"
+    "phpunit/phpunit": "~12.5.50 || ~13.5.5"
   },
   "autoload": {
     "psr-4": {

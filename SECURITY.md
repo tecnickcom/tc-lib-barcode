@@ -18,17 +18,26 @@ We strongly recommend always running the latest release.
 
 If you discover or suspect a security vulnerability, follow responsible disclosure:
 
-1. **Email** the maintainer directly at **[info@tecnick.com](mailto:info@tecnick.com)** with the subject line:  
-   `[SECURITY] tc-lib-barcode - <brief description>`
+1. Report it privately through one of these channels:
+   - **GitHub Security (preferred)**: [open a private vulnerability report](https://github.com/tecnickcom/tc-lib-barcode/security/advisories/new).
+   - **Email**: write to the maintainer at **[info@tecnick.com](mailto:info@tecnick.com)** with the subject line:  
+     `[SECURITY] tc-lib-barcode - <brief description>`
 2. Include as much detail as possible (see [What to include](#what-to-include) below).
 3. You will receive an acknowledgement as soon as possible.
 4. We will work on a fix or mitigation as promptly as the complexity of the issue allows.
 
-If you do not receive a timely response, please follow up by replying to the same email thread.
+If you do not receive a timely response, please follow up by replying in the same GitHub report or email thread.
 
 ---
 
 ## What to Include
+
+> [!IMPORTANT]
+> Please describe the problem, not the solution.
+>
+> Patches, diffs, and proposed code included in vulnerability reports cannot be used: unsolicited code cannot be merged without a signed CLA, and reading it prevents the change from being implemented independently.
+>
+> Pull requests are restricted to project collaborators and require a signed CLA, so please keep reports focused on the behaviour you observed.
 
 A high-quality report helps us triage and fix issues faster. Please provide:
 
@@ -38,7 +47,6 @@ A high-quality report helps us triage and fix issues faster. Please provide:
 - **Expected vs. actual behaviour**: what you expected to happen and what actually happened.
 - **Environment**: PHP version, OS, library version (output of `composer show tecnickcom/tc-lib-barcode`).
 - **CVE / CWE reference** (optional): a relevant classification, if already identified.
-- **Suggested fix** (optional): a patch or proposed mitigation.
 
 ---
 
@@ -56,6 +64,7 @@ Integrators are responsible for sanitising input **before** passing it to the li
 
 | Channel | Details |
 |---------|---------|
+| Security report (preferred) | <https://github.com/tecnickcom/tc-lib-barcode/security/advisories/new> |
 | Security email | [info@tecnick.com](mailto:info@tecnick.com) |
 | Project website | <https://tcpdf.org> |
 | GitHub repository | <https://github.com/tecnickcom/tc-lib-barcode> |

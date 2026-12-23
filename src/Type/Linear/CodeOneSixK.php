@@ -166,7 +166,8 @@ class CodeOneSixK extends \Com\Tecnick\Barcode\Type\Linear\CodeOneTwoEight
      */
     protected function applyImpliedCharacter(array $code_data): array
     {
-        if (($code_data[0] ?? null) === $this::FNC1 && $this->mode !== 0) {
+        $first = $code_data[0] ?? null;
+        if ($first === $this::FNC1 && $this->mode !== 0) {
             // Code Set B or Code Set C with an implied FNC 1
             $this->mode += 2;
             \array_shift($code_data);
@@ -178,7 +179,8 @@ class CodeOneSixK extends \Com\Tecnick\Barcode\Type\Linear\CodeOneTwoEight
         }
 
         foreach ([1, 2] as $offset) {
-            if (($code_data[$offset] ?? null) !== $this::CODE_C) {
+            $code = $code_data[$offset] ?? null;
+            if ($code !== $this::CODE_C) {
                 continue;
             }
 

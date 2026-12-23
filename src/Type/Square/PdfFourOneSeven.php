@@ -318,7 +318,8 @@ class PdfFourOneSeven extends \Com\Tecnick\Barcode\Type\Square\PdfFourOneSeven\C
             $codewords = \array_merge($codewords, $cws);
         }
 
-        if (($codewords[0] ?? 0) === 900) {
+        $first = $codewords[0] ?? 0;
+        if ($first === 900) {
             // Text Alpha is the default mode, so remove the first code
             \array_shift($codewords);
         }
